@@ -9,7 +9,7 @@
 <body>
     <div id="main">
         <header>
-            <span><img id="logo" src="assets/icon.png" alt="Logó"></span>
+            <span id="logo-container"><img src="assets/icon.png" alt="Logó"></span>
             <nav>
                 <a href="#intro">Hírek</a>
                 <a href="#content">Szolgáltatásaink</a>
@@ -19,34 +19,36 @@
         <div id="intro">
             <h1>Webáruházunk karácsonyi kínálata már elérhető!</h1>
             <p>Vásárolj különböző dekorációkat, csomagolópapírt és egyéb karácsoyi kellékeket olcsón.</p>
-            <span>
-                <a></a>
-                <a></a>
-            </span>
+            <div>
+                <a href="">Kínálat megtekintése</a>
+                <a href="#foot">Hírlevelünk</a>
+            </div>
         </div>
         <content id="content">
             <div id="cards">
-                <span class="card">
-                    <img>
-                    <h2>Kártya 1</h2>
-                    <p>Lorem ipsum dolor sit amet</p>
+                <span class="card" id="1">
+                    <h2>Egyedi dekorációk</h2>
+                    <p>Külön kérelemre készítünk egyedi dekorációkat is.</p>
                 </span>
-                <span class="card">
-                    <img>
-                    <h2>Kártya 2</h2>
-                    <p>Lorem ipsum dolor sit amet</p>
+                <span class="card" id="2">
+                    <h2>A nasit is mi álljuk</h2>
+                    <p>A naponta frissülő készletből vásárolhatsz édességes csomagokat.</p>
                 </span>
-                <span class="card">
-                    <img>
-                    <h2>Kártya 3</h2>
-                    <p>Lorem ipsum dolor sit amet</p>
+                <span class="card" id="3">
+                    <h2>Az ünnepi hangulatot is házhoz szállítjuk</h2>
+                    <p>Kis-közepes karácsonyfákat is kínálunk.</p>
                 </span>
             </div>
         </content>
         <footer id="foot">
-            <a>Kapcsolat</a>
-            <a>Hírlevél</a>
+            <a href="assets/icon.png">Kapcsolat</a>
+            <a href="https://mailchimp.com" target="_blank">Hírlevél</a>
             <span id="about"><p>davee&copy; 2026</p></span>
+            <p id="sources">
+                Források:<br>
+                Ikon: Flaticon<br>
+                Hírek sáv háttere + kártyák hátterei: Pexels
+            </p>
         </footer>
     </div>
 </body>
