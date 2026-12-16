@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: 105%;
+    background-repeat: no-repeat;
+}
+
+body {
+    font-family: Arial;
+    background-color: #a2d7ff;
+    color: white;
+}
+
+#main {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+header {
+    height: 6vh;
+    padding: 0 20px;
+}
+
+#logo-container {
+    float: left;
+    margin-right: -64px;
+}
+
+nav {
+    text-align: center;
+    padding-top: 22px;
+}
+
+#intro {
+    height: 35vh;
+    padding: 0 20px;
+    background-image: url('assets/header-capsule.jpg');
+    color: white;
+    font-size: 120%;
+}
+
+#intro h1 {
+    padding-top: 14vh;
+    margin-bottom: 5px;
+}
+
+#intro div {
+    margin-top: 10px;
+}
+
+#intro div a {
+    margin-right: 10px;
+    padding: 4px;
+    background-color: #000;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: smaller;
+}
+
+content {
+    height: 60vh;
+}
+
+#cards {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.card {
+    width: 170px;
+    height: 40vh;
+    display: inline-table;
+    margin: 20px 69px;
+    background-color: #3faaf0;
+    border-radius: 14px;
+    color: white;
+}
+
+.card h2 {
+    padding-top: 7vh;
+    margin-bottom: 10px;
+}
+
+#first {
+    background-image: url(assets/card-1.jpg);
+}
+
+#second {
+    background-image: url(assets/card-3.jpg);
+}
+
+#third {
+    background-image: url(assets/card-2.jpg);
+}
+
+#first, #second, #third {
+    padding: 0 20px;
+    background-size: cover;
+}
+
+footer {
+    height: 15vh;
+    padding: 20px;
+}
+
+#about {
+    float: right;
+}
+
+#sources {
+    margin-top: 40px;
+    font-size: 60%;
+    color: #777;
+}
+
+header, footer {
+    background-color: #000;
+}
+
+a {
+    padding: 4px;
+    font-size: smaller;
+    color: white;
+}
+
+a:link {
+    color: white;
+}
+
+a:open {
+    color: #dfdfdf;
+}
+
+a:hover {
+    color: #eee;
+}
+
+a:visited {
+    color: #ccc;
+}
